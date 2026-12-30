@@ -22,7 +22,7 @@ The selected firmware uses the Arduino Nano 33 BLE Sense Rev2 and a separate DS1
 - [Alternative hardware iteration](firmware/earlier-versions/Thermobaddie/Thermobaddie.ino) — separate skin-temperature sensor but uses older Nano 33 BLE Sense sensor libraries.
 - [Baseline-calibration experiment](firmware/earlier-versions/working_thermo/working_thermo.ino) — Rev2 sensor libraries, calibration and relative threshold logic; this alternative does not read a separate skin-temperature sensor.
 
-The iteration using a separate skin sensor was selected as the main portfolio sketch because it matches the described final hardware. The order of other iterations and the firmware actually installed on the device have not been independently confirmed.
+The iteration using a separate skin sensor was selected as the primary firmware because it matches the described final hardware. The order of other iterations and the firmware actually installed on the device have not been independently confirmed.
 
 ## Software approach
 
@@ -32,8 +32,8 @@ The selected sketch collects multiple sensor inputs, derives a simple weighted s
 
 Each sketch is stored in its own matching folder. The primary sketch imports ArduinoBLE, Arduino_HS300x, Arduino_BMI270_BMM150, OneWire, DallasTemperature and DHT. The older alternate sketch imports the original board's Arduino_HTS221 and Arduino_LSM9DS1 libraries instead.
 
-## Limitations and portfolio scope
+## Limitations
 
 These sketches are preserved exactly as supplied. They have been inspected, but compilation, hardware operation, sensor calibration and the alert thresholds have not been independently verified. The score is experimental: the raw pulse input is not heart rate in BPM; humidity is not sweat output; skin temperature is not core body temperature. The prototype cannot be relied upon to detect, predict, diagnose or rule out heat-related illness. Demonstrate on a bench or with simulated inputs; never induce heat stress in a person for a demonstration.
 
-Working demonstration videos and build documentation are intended to accompany the MIT Maker Portfolio submission separately. No participant records are included. No open-source license file has been added.
+
